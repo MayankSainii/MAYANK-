@@ -1,0 +1,14 @@
+#outer{
+    background-color: rgb(18, 223, 83);
+       width: 100px;
+       height: 25px;
+}
+#inner{
+    background-color: cornflowerblue;
+      width: 200px;
+      height: 25px;
+}
+h1{
+    width: 90px;
+    height: 20px;
+}
